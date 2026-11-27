@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.github
+.env*
+test-results
+playwright-report
+tests
+docs
+README.md
+*.zip
+.DS_Store
+
